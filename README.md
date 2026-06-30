@@ -30,11 +30,11 @@ The project follows the following engineering workflow:
 ```text
 UAV Survey
  ↓
-WebODM Photogrammetry Processing
+WebODM / RealitySCAN Photogrammetry Processing
  ↓
 Orthophoto + DSM + Terrain Model
  ↓
-QGIS Terrain Analysis
+QGIS Terrain Analysis / RealitySCAN
  ↓
 Bench Geometry Extraction
  ↓
